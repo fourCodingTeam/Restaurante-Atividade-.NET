@@ -1,0 +1,37 @@
+﻿@page
+@model Restaurante.Presentation.Pages.Prato.IndexModel
+
+<h2 class="fw-bold mb-4">Pratos da Categoria: @Model.CategoriaNome</h2>
+
+<div class="d-flex justify-content-between mb-3">
+    <a class="btn btn-secondary" asp-page="/Categoria/Index">
+        <i class="bi bi-arrow-left"></i> Voltar para Categorias
+    </a>
+
+    <a class="btn btn-primary" asp-page="Create" asp-route-categoriaId="@Model.CategoriaId">
+        <i class="bi bi-plus-lg"></i> Novo Prato
+    </a>
+</div>
+
+<table class="table table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <th>Nome</th>
+            <th>Preço</th>
+            <th class="text-end">Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model.Pratos)
+        {
+            <tr>
+                <td>@p.Nome</td>
+                <td>@p.Preco.ToString("C")</td>
+                <td class="text-end">
+                    <a class="btn btn-warning btn-sm" asp-page="Edit" asp-route-id="@p.Id"><i class="bi bi-pencil"></i></a>
+                    <a class="btn btn-danger btn-sm" asp-page="Delete" asp-route-id="@p.Id"><i class="bi bi-trash"></i></a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

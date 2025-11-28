@@ -1,0 +1,13 @@
+﻿@page "{id:guid}"
+@model Restaurante.Presentation.Pages.Categoria.DeleteModel
+
+<h2 class="fw-bold mb-4 text-danger">Excluir Categoria</h2>
+
+<div class="alert alert-danger">
+    Tem certeza que deseja excluir a categoria <strong>@Model.Categoria.Nome</strong>?
+</div>
+
+<form method="post">
+    <button class="btn btn-danger"><i class="bi bi-trash"></i> Excluir</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>

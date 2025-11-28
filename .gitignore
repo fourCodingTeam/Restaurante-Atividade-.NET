@@ -1,0 +1,111 @@
+﻿## ======== Visual Studio / .NET ========
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.dll
+*.exe
+*.app
+*.pdb
+*.cache
+*.log
+
+# Visual Studio working directory (MUITO IMPORTANTE)
+.vs/
+
+# IIS Express
+.vs/Restaurante/
+.vs/Restaurante-Atividade-.NET/
+applicationhost.config
+
+# Auto-generated VS files
+.vscode/
+*.code-workspace
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Backup & temp files
+*.bak
+*.tmp
+*.temp
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+.nuget/
+
+# Entity Framework Core Migrations bin/obj
+Migrations/bin/
+Migrations/obj/
+
+# Publish files
+wwwroot/lib/
+
+# Logs
+*.log
+
+# Dotnet Tools
+.dotnet-tools/
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+## ======== Database Files ========
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# EF Cache
+*.v13.suo
+*.v17.suo
+
+## ======== Git ========
+*.orig
+*.patch
+*.rej
+
+## ======== Copilot / AI sessions ========
+copilot-chat/
+**/CopilotIndices/
+**/SemanticSymbols.db
+**/CodeChunks.db
+**/CodeChunks.db-shm
+**/CodeChunks.db-wal
+**/SemanticSymbols.db-shm
+**/SemanticSymbols.db-wal
+**/DocumentLayout.json
+**/DocumentLayout.backup.json
+**/VSWorkspaceState.json
+
+## ======== Other IDE Caches ========
+
+# JetBrains
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Temp folders
+tmp/
+temp/

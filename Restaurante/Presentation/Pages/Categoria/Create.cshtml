@@ -1,0 +1,22 @@
+﻿@page
+@model Restaurante.Presentation.Pages.Categoria.CreateModel
+
+<h2 class="fw-bold mb-4">Nova Categoria</h2>
+
+<form method="post" class="row g-3">
+
+    <div class="col-12">
+        <label class="form-label fw-semibold">Nome</label>
+        <input asp-for="Categoria.Nome" class="form-control" />
+        <span class="text-danger" asp-validation-for="Categoria.Nome"></span>
+    </div>
+
+    <div class="col-12 mt-3">
+        <button class="btn btn-success"><i class="bi bi-check-lg"></i> Salvar</button>
+        <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

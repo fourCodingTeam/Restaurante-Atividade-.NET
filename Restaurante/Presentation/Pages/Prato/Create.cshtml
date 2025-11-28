@@ -1,0 +1,29 @@
+﻿@page "{categoriaId:guid}"
+@model Restaurante.Presentation.Pages.Prato.CreateModel
+
+<h2 class="fw-bold mb-4">Novo Prato</h2>
+
+<form method="post" class="row g-3">
+    <input type="hidden" asp-for="Prato.CategoriaId" />
+
+    <div class="col-12">
+        <label class="form-label fw-semibold">Nome</label>
+        <input asp-for="Prato.Nome" class="form-control" />
+        <span class="text-danger" asp-validation-for="Prato.Nome"></span>
+    </div>
+
+    <div class="col-12">
+        <label class="form-label fw-semibold">Preço</label>
+        <input asp-for="Prato.Preco" class="form-control" />
+        <span class="text-danger" asp-validation-for="Prato.Preco"></span>
+    </div>
+
+    <div class="col-12 mt-3">
+        <button class="btn btn-success"><i class="bi bi-check-lg"></i> Salvar</button>
+        <a asp-page="Index" asp-route-categoriaId="@Model.Prato.CategoriaId" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,52 @@
+﻿@page
+@model Restaurante.Presentation.Pages.Categoria.IndexModel
+
+<h2 class="fw-bold mb-4">Categorias</h2>
+
+<form method="get" class="d-flex justify-content-between mb-3">
+    <input type="text" name="busca" value="@Request.Query["busca"]"
+           class="form-control w-50" placeholder="Buscar categoria..." />
+
+    <a class="btn btn-primary" asp-page="Create">
+        <i class="bi bi-plus-lg"></i> Nova Categoria
+    </a>
+</form>
+
+<table class="table table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <th>Nome</th>
+            <th>Pratos</th>
+            <th class="text-end">Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model.Categorias)
+        {
+            <tr>
+                <td>@c.Nome</td>
+                <td>@c.QuantidadePratos</td>
+                <td class="text-end">
+                    <a class="btn btn-secondary btn-sm"
+                       asp-page="/Prato/Index"
+                       asp-route-categoriaId="@c.Id">
+                        <i class="bi bi-egg-fried"></i> Pratos
+                    </a>
+
+                    <a class="btn btn-warning btn-sm" asp-page="Edit" asp-route-id="@c.Id">
+                        <i class="bi bi-pencil"></i>
+                    </a>
+
+                    <a class="btn btn-info btn-sm" asp-page="Details" asp-route-id="@c.Id">
+                        <i class="bi bi-info-circle"></i>
+                    </a>
+
+                    <a class="btn btn-danger btn-sm" asp-page="Delete" asp-route-id="@c.Id">
+                        <i class="bi bi-trash"></i>
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>
